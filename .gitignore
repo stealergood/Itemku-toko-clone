@@ -1,0 +1,25 @@
+# Dokumentasi internal (tidak ikut di-push)
+doc/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies & build
+node_modules/
+vendor/
+__pycache__/
+.venv/
+dist/
+build/
+.next/
+coverage/
+
+# Log, OS, editor
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/settings.local.json
